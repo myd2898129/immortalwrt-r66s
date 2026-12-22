@@ -11,7 +11,3 @@
 #
 git clone https://github.com/sirpdboy/luci-app-ddns-go.git package/ddns-go
 git clone https://github.com/huladabang/luci-theme-maofan.git package/maofan
-cd package/maofan
-git tag
-git checkout v1.3.2
-
